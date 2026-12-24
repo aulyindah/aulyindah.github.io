@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Indah Auliya | Mathematics and data</title>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&family=Manrope:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--noir:#111318;--navy:#17264f;--cobalt:#315bce;--mist:#b7c1cc;--bg:#fff;--ink:#111318;--soft:#4f5b6b;--card:#f4f6f9}
+@media(prefers-color-scheme:dark){:root{color-scheme:dark;--bg:#111318;--ink:#f2f4f8;--soft:#b7c1cc;--card:#1b2030}}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:60px}
+body{margin:0;font:400 16px/1.65 Manrope,system-ui,sans-serif;background:var(--bg);color:var(--ink)}
+h1,h2{font-family:Fraunces,Georgia,serif;line-height:1.1;margin:0 0 16px}h2{font-size:2rem}h3{margin:0 0 4px;font-size:1.05rem}p{margin:0 0 12px}
+nav{position:sticky;top:0;z-index:2;display:flex;gap:22px;overflow-x:auto;padding:14px 6vw;background:var(--noir)}
+nav a{color:var(--mist);text-decoration:none;font-weight:600;white-space:nowrap}nav a:hover{color:#fff}
+header{background:linear-gradient(135deg,var(--noir) 35%,var(--navy) 75%,var(--cobalt));color:#fff;padding:72px 6vw;display:flex;flex-wrap:wrap;gap:40px;align-items:center;justify-content:space-between}
+header h1{font-size:clamp(2.8rem,9vw,5.5rem)}header p{max-width:52ch;color:#dbe2ec}
+.photo{width:230px;height:230px;border-radius:50%;border:4px solid var(--mist);display:grid;place-items:center;font:600 4rem Fraunces,serif;overflow:hidden;position:relative}
+.photo img{position:absolute;width:100%;height:100%;object-fit:cover}
+.links{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+.links a,button{font:600 .9rem Manrope,sans-serif;border:1px solid var(--cobalt);border-radius:99px;padding:8px 16px;cursor:pointer;text-decoration:none}
+.links a{color:#fff;border-color:var(--mist)}button{background:none;color:var(--ink)}button[aria-pressed=true]{background:var(--cobalt);color:#fff}
+section{padding:56px 6vw;max-width:1100px;margin:auto}a{color:var(--cobalt)}
+@media(prefers-color-scheme:dark){section a{color:#8fabf5}}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+.card{background:var(--card);border-radius:14px;padding:20px;border-top:4px solid var(--cobalt)}
+.soft,small{color:var(--soft)}.grow{margin-top:24px;font-size:.85rem;color:var(--soft);border-top:1px dashed var(--mist);padding-top:10px}
+.row{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 18px}
+.bar{display:grid;grid-template-columns:150px 1fr 40px;gap:10px;align-items:center;margin:8px 0}
+.bar i{display:block;height:12px;border-radius:9px;background:var(--cobalt);transition:width .4s}
+.scroll{overflow-x:auto}table{border-collapse:collapse;width:100%;min-width:420px}td,th{text-align:left;padding:8px;border-bottom:1px solid var(--mist)}
+</style>
+</head>
+<body>
+<nav><a href="#about">About</a><a href="#home">Home</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#awards">Awards</a><a href="#highlights">Highlights</a><a href="#notes">Notes</a><a href="#next">What’s Next</a><a href="#contact">Contact</a></nav>
+
+<header id="about">
+<div>
+<h1>Indah Auliya</h1>
+<p><b>Mathematics student exploring data, modeling, and research.</b></p>
+<p>I study at Universitas Airlangga. I enjoy turning real-world problems into something that can be measured, modeled, and understood.</p>
+<div class="links"><a href="https://github.com/aulyindah">GitHub</a><a href="http://www.linkedin.com/in/indah-auliya-48aul">LinkedIn</a><a href="https://instagram.com/aulyindah">Instagram</a><a href="https://tiktok.com/@aulyindah">TikTok</a><a href="mailto:indahauliya784@gmail.com">Email</a></div>
+</div>
+<div class="photo">IA<img src="foto.jpg" alt="Portrait of Indah Auliya" onerror="this.remove()"></div>
+</header>
+
+<section id="home">
+<h2>In the news</h2>
+<article class="card"><small>UNAIR News · GEMASTIK 2026</small><h3>Team Indra Ganz reaches the GEMASTIK final with solar potential mapping</h3><p>Our data mining study on where solar power could be developed across Indonesia made it to the national final.</p><a href="https://unair.ac.id/inovasi-pemetaan-potensi-plts-tim-indra-ganz-unair-tembus-final-gemastik-2026/">Read the article (in Indonesian)</a></article>
+<p class="grow">Still growing · more news soon</p>
+</section>
+
+<section id="experience">
+<h2>Experience</h2>
+<div class="row" id="filters"></div>
+<div class="grid" id="xp"></div>
+<p class="grow">Still growing · more experiences soon</p>
+</section>
+
+<section id="projects">
+<h2>SolarMap: solar potential across Indonesia</h2>
+<p>A two-layer study of 514 districts. One layer ranks priority (Entropy, TOPSIS, Jenks). The other finds the suitable type of solar system (K-Means).</p>
+<p class="soft">Team: Indah Auliya, Muhammad Raafi’ Adhinandra, Azgan Rizal Sani. Supervisor: Dr. Indra Kharisma Raharjana.</p>
+<h3>Choose a priority zone</h3>
+<div class="row" id="zones"></div>
+<div class="card" aria-live="polite"><p id="sum"></p><div id="bars"></div></div>
+<h3 style="margin-top:24px">Five highest scores</h3>
+<div class="scroll"><table><tr><th>District</th><th>Province</th><th>SPI</th></tr><tr><td>Sukamara</td><td>Central Kalimantan</td><td>0.866</td></tr><tr><td>Hulu Sungai Utara</td><td>South Kalimantan</td><td>0.851</td></tr><tr><td>Barito Kuala</td><td>South Kalimantan</td><td>0.759</td></tr><tr><td>Pulang Pisau</td><td>Central Kalimantan</td><td>0.741</td></tr><tr><td>Hulu Sungai Selatan</td><td>South Kalimantan</td><td>0.721</td></tr></table></div>
+<p class="soft">SPI is a relative score from 0 to 1, not a percentage of potential.</p>
+<p class="grow">Still growing · interactive map soon</p>
+</section>
+
+<section id="awards">
+<h2>Awards</h2>
+<div class="grid">
+<div class="card"><small>2026</small><h3>Finalist, GEMASTIK Data Mining</h3><p>National ICT student competition</p></div>
+<div class="card"><small>2024</small><h3>4th place, Mathematics OSN</h3><p>Regency/city level, with a special award from Puspresnas</p></div>
+<div class="card"><small>2024</small><h3>Silver medal, MARS</h3><p>Math and Real Science Competition, POSI</p></div>
+<div class="card"><small>2023</small><h3>3rd place, History Quiz</h3><p>Regency level, Tuban</p></div>
+<div class="card"><small>2025</small><h3>Top science graduate</h3><p>SMA Negeri Jatirogo</p></div>
+</div>
+<p class="grow">Still growing</p>
+</section>
+
+<section id="highlights">
+<h2>Highlights</h2>
+<p class="soft">Photos and moments from research, teaching, and competitions are coming soon.</p>
+<p class="grow">Still growing</p>
+</section>
+
+<section id="notes">
+<h2>Notes: things I’m curious about</h2>
+<div class="grid">
+<div class="card"><h3>Is sunlight enough?</h3><p>In our study, suitable land separated regions far more than sunlight did. What else do we assume matters most?</p></div>
+<div class="card"><h3>How stable is a ranking?</h3><p>Changing the weights can reorder a list. When should we trust it?</p></div>
+</div>
+<p class="grow">Still growing · more notes soon</p>
+</section>
+
+<section id="next">
+<h2>What’s Next</h2>
+<p><b>Now:</b> a systematic literature review on acupuncture and quality of life in end-stage kidney disease, with a UKM Penalaran research delegation.</p>
+<p><b>Exploring:</b> data science, data analysis, mathematical modeling, and research.</p>
+<p class="grow">Still growing</p>
+</section>
+
+<section id="contact">
+<h2>Let’s connect</h2>
+<p>Open to research, data projects, and tutoring.</p>
+<p><a href="mailto:indahauliya784@gmail.com">indahauliya784@gmail.com</a></p>
+<p class="grow">Still growing</p>
+</section>
+
+<script>
+const X=[
+['Research','Data mining research, GEMASTIK','Jul – Aug 2026','Collected data with Python, analysed it, and co-wrote the paper.'],
+['Research','Research Delegation, UKM Penalaran','Jun 2026 – now','Literature search, screening, extraction, and manuscript writing.'],
+['Organisation','HR training and development staff, UKM Penalaran','Sep 2025 – now','Academic discussion and collaborative learning.'],
+['Organisation','Project lead, Excellent Pena, UKM Penalaran','Jan – Apr','Led the programme, coordinated divisions, and reported results.'],
+['Organisation','Public relations and permits, study visit','Apr – Aug 2026','Coordinated external partners and documents.'],
+['Organisation','Science department intern, HIMATIKA','Sep – Nov 2025','Shared academic information and helped coordinate tutoring.'],
+['Organisation','Algebra problem team, Math and Logic Competition','Sep – Nov 2025','Wrote and reviewed problems for a national school competition.'],
+['Teaching','Volunteer teacher, SDN Kedungjambangan','2025','Taught grade 1 reading, counting, and simple logic.'],
+['Teaching','Independent peer tutor','2023 – now','Explaining difficult ideas in a simple, structured way.'],
+['Organisation','English Club, English Bee Smaja','2022 – 2024','Practised English communication.']];
+const $=id=>document.getElementById(id);
+function buttons(box,names,fn){names.forEach((n,i)=>{const b=document.createElement('button');b.textContent=n;b.onclick=()=>{[...box.children].forEach(c=>c.setAttribute('aria-pressed',c===b));fn(i)};box.appendChild(b)});box.firstChild.click()}
+const F=['All','Research','Teaching','Organisation'];
+buttons($('filters'),F,i=>$('xp').innerHTML=X.filter(x=>!i||x[0]===F[i]).map(x=>`<div class="card"><small>${x[2]}</small><h3>${x[1]}</h3><p>${x[3]}</p></div>`).join(''));
+const Z=[[1,11,0,0],[7,44,6,4],[15,11,159,49],[26,0,24,157]],T=['Rooftop on-grid','Utility scale','Communal off-grid','Hybrid'];
+buttons($('zones'),['Very high','High','Medium','Low'],i=>{const n=Z[i].reduce((a,b)=>a+b);$('sum').innerHTML=`<b>${n} of 514 districts</b> · suggested system types:`;$('bars').innerHTML=Z[i].map((v,j)=>`<div class="bar"><span>${T[j]}</span><span><i style="width:${v/n*100}%"></i></span><b>${v}</b></div>`).join('')});
+</script>
+</body>
+</html>
